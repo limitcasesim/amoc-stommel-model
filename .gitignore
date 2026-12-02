@@ -1,0 +1,36 @@
+# secrets: never commit
+.env
+*.env
+*.docx
+
+# local environment
+.venv/
+__pycache__/
+*.pyc
+
+# fonts: keep only the two weights the renderer uses, plus the licence
+assets/fonts/*
+!assets/fonts/inter/
+assets/fonts/inter/*
+!assets/fonts/inter/LICENSE.txt
+!assets/fonts/inter/extras/
+assets/fonts/inter/extras/*
+!assets/fonts/inter/extras/ttf/
+assets/fonts/inter/extras/ttf/*
+!assets/fonts/inter/extras/ttf/Inter-Regular.ttf
+!assets/fonts/inter/extras/ttf/Inter-Bold.ttf
+
+# map data: unzipped shapefiles only
+data/raw/*.zip
+
+# build output: keep the model results and the small text files, not video or audio
+build/*
+!build/model/
+!build/captions.srt
+!build/chapters.txt
+!build/credits.txt
+!build/timings.json
+!build/audio/
+build/audio/*
+!build/audio/alignment.json
+!build/audio/music_cues.json

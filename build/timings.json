@@ -1,0 +1,387 @@
+[
+ {
+  "start": 0.0,
+  "end": 8.600000000000001,
+  "i0": 0,
+  "fn": "s_hook_model",
+  "phrase": "I built the ocean current"
+ },
+ {
+  "start": 8.600000000000001,
+  "end": 13.680000000000001,
+  "i0": 24,
+  "fn": "s_hook_collapse",
+  "phrase": "For a long time, almost"
+ },
+ {
+  "start": 13.680000000000001,
+  "end": 23.56,
+  "i0": 34,
+  "fn": "s_hook_hyst",
+  "phrase": "And the part I keep"
+ },
+ {
+  "start": 23.56,
+  "end": 31.2,
+  "i0": 66,
+  "fn": "s_hook_cloud",
+  "phrase": "So if this happens"
+ },
+ {
+  "start": 31.2,
+  "end": 42.68,
+  "i0": 89,
+  "fn": "s_paradox_map",
+  "phrase": "Start with a map"
+ },
+ {
+  "start": 42.68,
+  "end": 54.2,
+  "i0": 123,
+  "fn": "s_paradox_temps",
+  "phrase": "In January, London"
+ },
+ {
+  "start": 54.2,
+  "end": 72.16,
+  "i0": 145,
+  "fn": "s_current",
+  "phrase": "Part of the reason"
+ },
+ {
+  "start": 72.16,
+  "end": 79.72,
+  "i0": 194,
+  "fn": "s_acronym",
+  "phrase": "Scientists call it"
+ },
+ {
+  "start": 79.72,
+  "end": 91.39999999999999,
+  "i0": 210,
+  "fn": "s_drain",
+  "phrase": "People usually describe"
+ },
+ {
+  "start": 91.39999999999999,
+  "end": 110.8,
+  "i0": 245,
+  "fn": "s_caveat",
+  "phrase": "To be fair"
+ },
+ {
+  "start": 110.8,
+  "end": 128.147,
+  "i0": 302,
+  "fn": "s_rapid",
+  "phrase": "So how big is this thing"
+ },
+ {
+  "start": 128.147,
+  "end": 137.64,
+  "i0": 344,
+  "fn": "s_scale",
+  "phrase": "That's roughly eighty"
+ },
+ {
+  "start": 137.64,
+  "end": 144.92,
+  "i0": 368,
+  "fn": "s_gauge_intro",
+  "phrase": "Seventeen. Hold on"
+ },
+ {
+  "start": 144.92,
+  "end": 178.44,
+  "i0": 390,
+  "fn": "s_two_box",
+  "phrase": "Now, I can't simulate"
+ },
+ {
+  "start": 178.44,
+  "end": 191.64,
+  "i0": 483,
+  "fn": "s_salt_loop",
+  "phrase": "There's a catch"
+ },
+ {
+  "start": 191.64,
+  "end": 206.44,
+  "i0": 518,
+  "fn": "s_two_states",
+  "phrase": "Two boxes and one loop"
+ },
+ {
+  "start": 206.44,
+  "end": 220.16,
+  "i0": 558,
+  "fn": "s_theory",
+  "phrase": "Before I trust my code"
+ },
+ {
+  "start": 220.16,
+  "end": 239.79999999999998,
+  "i0": 595,
+  "fn": "s_validation",
+  "phrase": "So I swept"
+ },
+ {
+  "start": 239.79999999999998,
+  "end": 251.88,
+  "i0": 646,
+  "fn": "s_exp1_intro",
+  "phrase": "Experiment one"
+ },
+ {
+  "start": 251.88,
+  "end": 265.96,
+  "i0": 674,
+  "fn": "s_exp1_slide",
+  "phrase": "The dial goes up"
+ },
+ {
+  "start": 265.96,
+  "end": 277.56,
+  "i0": 704,
+  "fn": "s_cliff",
+  "phrase": "At one point two"
+ },
+ {
+  "start": 277.56,
+  "end": 290.48,
+  "i0": 734,
+  "fn": "s_why",
+  "phrase": "What happened was the salt loop"
+ },
+ {
+  "start": 290.48,
+  "end": 293.56,
+  "i0": 766,
+  "fn": "s_undo",
+  "phrase": "Fine, I thought"
+ },
+ {
+  "start": 293.56,
+  "end": 305.48,
+  "i0": 775,
+  "fn": "s_return",
+  "phrase": "So I did"
+ },
+ {
+  "start": 305.48,
+  "end": 320.76,
+  "i0": 807,
+  "fn": "s_hysteresis",
+  "phrase": "That's called hysteresis"
+ },
+ {
+  "start": 320.76,
+  "end": 343.15999999999997,
+  "i0": 853,
+  "fn": "s_nahosmip",
+  "phrase": "Now, a fair objection"
+ },
+ {
+  "start": 343.15999999999997,
+  "end": 357.24,
+  "i0": 914,
+  "fn": "s_sliders",
+  "phrase": "One run is one guess"
+ },
+ {
+  "start": 357.24,
+  "end": 369.32,
+  "i0": 949,
+  "fn": "s_cloud",
+  "phrase": "So I gave each"
+ },
+ {
+  "start": 369.32,
+  "end": 383.64,
+  "i0": 986,
+  "fn": "s_hist",
+  "phrase": "The cliff moved a lot"
+ },
+ {
+  "start": 383.64,
+  "end": 396.76,
+  "i0": 1028,
+  "fn": "s_same_shape",
+  "phrase": "Here's the part that matters"
+ },
+ {
+  "start": 396.76,
+  "end": 403.32,
+  "i0": 1065,
+  "fn": "s_experts_intro",
+  "phrase": "For dates, you need"
+ },
+ {
+  "start": 403.32,
+  "end": 416.84,
+  "i0": 1080,
+  "fn": "s_ditlevsen",
+  "phrase": "In 2023, Peter"
+ },
+ {
+  "start": 416.84,
+  "end": 432.6,
+  "i0": 1110,
+  "fn": "s_vanwesten",
+  "phrase": "In 2024"
+ },
+ {
+  "start": 432.6,
+  "end": 449.56,
+  "i0": 1148,
+  "fn": "s_baker",
+  "phrase": "Also in 2025"
+ },
+ {
+  "start": 449.56,
+  "end": 459.24,
+  "i0": 1189,
+  "fn": "s_drijfhout",
+  "phrase": "team ran models past"
+ },
+ {
+  "start": 459.24,
+  "end": 467.64,
+  "i0": 1214,
+  "fn": "s_table",
+  "phrase": "The IPCC says"
+ },
+ {
+  "start": 467.64,
+  "end": 486.2,
+  "i0": 1236,
+  "fn": "s_rightnow",
+  "phrase": "And right now"
+ },
+ {
+  "start": 486.2,
+  "end": 496.92,
+  "i0": 1282,
+  "fn": "s_verdict",
+  "phrase": "So here's where the science"
+ },
+ {
+  "start": 496.92,
+  "end": 500.68,
+  "i0": 1307,
+  "fn": "s_whatchanges",
+  "phrase": "So say it happens"
+ },
+ {
+  "start": 500.68,
+  "end": 526.68,
+  "i0": 1316,
+  "fn": "s_scenario",
+  "phrase": "My two boxes can't answer"
+ },
+ {
+  "start": 526.68,
+  "end": 538.787,
+  "i0": 1385,
+  "fn": "s_region1",
+  "phrase": "Region one"
+ },
+ {
+  "start": 538.787,
+  "end": 552.76,
+  "i0": 1407,
+  "fn": "s_region2",
+  "phrase": "Region two"
+ },
+ {
+  "start": 552.76,
+  "end": 558.6,
+  "i0": 1438,
+  "fn": "s_region3",
+  "phrase": "Region three"
+ },
+ {
+  "start": 558.6,
+  "end": 571.907,
+  "i0": 1448,
+  "fn": "s_plus4",
+  "phrase": "One detail from that study"
+ },
+ {
+  "start": 571.907,
+  "end": 591.907,
+  "i0": 1486,
+  "fn": "s_region4",
+  "phrase": "Region four"
+ },
+ {
+  "start": 591.907,
+  "end": 610.42,
+  "i0": 1543,
+  "fn": "s_region5",
+  "phrase": "Region five"
+ },
+ {
+  "start": 610.42,
+  "end": 614.28,
+  "i0": 1583,
+  "fn": "s_back_runs",
+  "phrase": "Now back to my five thousand"
+ },
+ {
+  "start": 614.28,
+  "end": 621.56,
+  "i0": 1600,
+  "fn": "s_replay",
+  "phrase": "Remember the slide"
+ },
+ {
+  "start": 621.56,
+  "end": 636.0,
+  "i0": 1619,
+  "fn": "s_nudge",
+  "phrase": "So I tried something else"
+ },
+ {
+  "start": 636.0,
+  "end": 659.96,
+  "i0": 1662,
+  "fn": "s_csd",
+  "phrase": "The warning isn't in"
+ },
+ {
+  "start": 659.96,
+  "end": 668.707,
+  "i0": 1728,
+  "fn": "s_lesson",
+  "phrase": "Here's what I take"
+ },
+ {
+  "start": 668.707,
+  "end": 674.92,
+  "i0": 1758,
+  "fn": "s_github",
+  "phrase": "The model, the five thousand runs"
+ },
+ {
+  "start": 674.92,
+  "end": 679.0,
+  "i0": 1776,
+  "fn": "s_comment",
+  "phrase": "Tell me where"
+ },
+ {
+  "start": 679.0,
+  "end": 686.12,
+  "i0": 1790,
+  "fn": "s_next",
+  "phrase": "Next time, I give"
+ },
+ {
+  "start": 686.12,
+  "end": 691.9,
+  "i0": 1813,
+  "fn": "s_signoff",
+  "phrase": "I run the numbers"
+ }
+]

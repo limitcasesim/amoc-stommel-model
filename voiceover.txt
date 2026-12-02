@@ -1,0 +1,101 @@
+I built the ocean current that keeps Europe warm, in code. Then I started pouring fresh water into it. A little at a time. For a long time, almost nothing happened. Then it collapsed. [pause] And the part I keep thinking about is what happened next. When I turned the water back down, to a level it had handled fine before, the current did NOT come back. So if this happens to the real ocean, how cold do your winters get? I ran it five thousand times to find out.
+
+Start with a map. London sits at fifty-one and a half degrees north. Go straight west across the Atlantic, and at almost the same latitude you hit St. Anthony, a fishing town in Newfoundland. In January, London averages about five degrees above freezing. St. Anthony averages about minus ten. Same latitude. Same sun. Fifteen degrees apart.
+
+Part of the reason is a current. Warm, salty water flows north from the tropics along the surface of the Atlantic. Up near Greenland and Iceland, it gives its heat to the air. It gets cold, it gets heavy, and it sinks. Then it flows back south, kilometres down.
+
+Scientists call it the AMOC. The Atlantic Meridional Overturning Circulation. I'll just call it the current.
+
+People usually describe it as a conveyor belt. I think a drain is closer. The pull comes from the north end, where the water sinks. Make that water lighter, and the drain starts to clog.
+
+To be fair, scientists still argue about how much of Europe's mild winter comes from the current and how much comes from the wind. A 2002 study led by Richard Seager gave most of the credit to the atmosphere. But in the big climate models, when the current switches off, northern Europe gets colder. A lot colder.
+
+So how big is this thing? Oceanographers measure flow in Sverdrups. One Sverdrup is a million cubic metres of water, every second. Since 2004, a line of instruments strung across the Atlantic, called RAPID, has measured the current at about seventeen Sverdrups. That's roughly eighty Amazon Rivers. It carries about one point two petawatts of heat north. That's around sixty times all the energy humans use.
+
+Seventeen. Hold on to that number. It's the flow, and it's the one number we'll follow for the rest of this video.
+
+Now, I can't simulate the whole ocean on my desk. So I used the oldest model of this current there is. Henry Stommel wrote it down in nineteen sixty-one. It has two boxes of water. One box is the warm, salty tropics. The other is the cold north. The difference in weight between them drives the flow. Cold makes the northern box heavy, and the flow speeds up. Fresh water makes it light, and the flow slows down. I scaled the model so its starting flow matches the seventeen Sverdrups that RAPID measures.
+
+There's a catch built in. The flow is what carries salt north. So if the flow weakens, less salt arrives. The north gets even fresher. And the flow weakens more. A loop that feeds itself.
+
+Two boxes and one loop. That's the whole model. And Stommel's big claim was that a system this simple can have two stable states. One where the current runs strong. And one where it barely runs, and even flows backwards.
+
+Before I trust my code with anything, it has to pass a test. The textbooks describe exactly how this model should behave. A strong state. A weak state. And a fold, where the strong state stops existing.
+
+So I swept the freshwater dial from zero upward and solved for every steady state the model allows. Here's what the theory predicts. And here's my code, on top. Thirty-nine steady states from my code, and every one sits on the theory curve. [pause] Good. The model works. Now let's break it.
+
+Experiment one. I start the current at full strength. Seventeen. Then I turn the freshwater dial up, slowly, the way melt from Greenland would add up over decades.
+
+The dial goes up. The flow slips. Sixteen. Fifteen. Thirteen. Eleven. It's getting weaker, but smoothly. Nothing in this line looks like a cliff.
+
+[pause] But here's where it gets weird.
+
+At one point two on the dial, the line doesn't bend. It falls. The flow drops from about five Sverdrups to below zero. The current is now running weakly backwards. [pause]
+
+What happened was the salt loop. Once the flow got weak enough, it stopped bringing enough salt north to keep the water heavy. Less salt, less flow, less salt. The drain clogged.
+
+Fine, I thought. I'll turn the water back down.
+
+So I did. I took the dial back to where the collapse happened. Nothing. Further. Still nothing. The current stayed weak until zero point nine, well below the point where it broke.
+
+That's called hysteresis. The way down and the way back up aren't the same road. To undo the collapse, easing off a little isn't enough. You'd have to cut the fresh water by about a quarter, down to a level the current used to shrug off.
+
+Now, a fair objection. My dial isn't measured in real meltwater. Two boxes can't tell you how many tonnes of ice it takes. But the big models show the same shape. In a 2023 comparison, eight major climate models got a large dose of fresh water, and then it was switched off. Half of them recovered. The other half stayed weak.
+
+One run is one guess. And the real ocean has numbers nobody knows exactly. How hard the air cools the north. How much that cooling makes the water heavier. How fast salt differences even out.
+
+So I gave each of those a plausible range around the textbook values, and ran the model five thousand times. Every run, I turned the dial up until the current broke, and wrote down where it happened.
+
+The cliff moved a lot. In the earliest runs, it came at about half the dial of my first run. In the latest, at nearly twice. The middle half of all runs broke between about one point one and one point five.
+
+Here's the part that matters. The cliff had the same shape in every run. What changed was where it sat. And my model can't put a date on it. It has no calendar. It has two boxes.
+
+For dates, you need the researchers with big models and real measurements. And they disagree.
+
+In 2023, Peter and Susanne Ditlevsen used sea temperature records going back to 1870. They estimated a collapse between 2025 and 2095, most likely around the middle of the century.
+
+In 2024, René van Westen's team in Utrecht found a physics-based warning sign. Their result: the current is on course to tip. A 2025 follow-up put the start of a collapse as early as 2063 under medium emissions.
+
+Also in 2025, Jonathan Baker's team at the Met Office pushed thirty-four climate models with extreme warming and extreme meltwater. The current weakened in all of them. It collapsed in none. Winds in the Southern Ocean kept it going.
+
+Sybren Drijfhout's team ran models past the year 2100. Under high emissions, the northern part of the current shut down by 2300 in seventy percent of runs.
+
+The IPCC says the current will very likely weaken this century. It has medium confidence that there's no abrupt collapse before 2100.
+
+And right now? RAPID measured eighteen to nineteen Sverdrups in its first years, and fifteen to seventeen in the 2010s. But a 2025 study that tracked heat leaving the ocean found no decline since the 1960s. Twenty years of direct measurements is still a short record.
+
+So here's where the science stands. Weakening is likely. A collapse this century is possible, and the published estimates run from likely to very unlikely.
+
+So say it happens. What changes where you live?
+
+My two boxes can't answer that. A box doesn't have cities. For this part, I'm using one published study. Van Westen and Baatsen, 2025. They simulated a world two degrees warmer than before industry, with the current collapsed, and let the climate settle for centuries. To get the collapse at all, they had to push their model hard with fresh water. So this is a scenario, not a forecast.
+
+Region one. The UK and Ireland. London's average winter: one point nine degrees. A once-a-decade cold snap: minus nineteen. Edinburgh: minus thirty.
+
+Region two. Scandinavia. Oslo's average winter: minus sixteen and a half. Its once-a-decade cold: close to minus forty-eight. In February, sea ice reaches the coasts of Norway and much of Britain.
+
+Region three. Western Europe. Paris, once a decade: minus eighteen.
+
+One detail from that study surprised me. In a world four degrees warmer, a collapse doesn't make northern Europe colder than it used to be. The warming wins. That isn't good news. You trade the cold for heat.
+
+Region four. The US East Coast. Here it's sea level, and it has already happened once. In 2009 and 2010, the current dipped by about thirty percent for a short time. Together with a shift in the winds, that pushed sea level north of New York City up by a hundred and twenty-eight millimetres in two years.
+
+Region five. West Africa and India. A 2024 comparison of climate models, led by Maya Ben-Yami, found that with a collapsed current, rain in the West African monsoon drops by about twenty-nine percent. India's summer monsoon drops by about nineteen.
+
+Now back to my five thousand runs. There was something in them I didn't go looking for.
+
+Remember the slide before the cliff? The flow was dropping, but smoothly. Nothing in that number said: cliff ahead.
+
+So I tried something else. I gave the current a small shove and timed how long it took to settle back. Far from the cliff, the nudge faded fast. Right before the cliff, the same nudge took about nine times longer to fade. [pause]
+
+The warning isn't in how strong the current is. It's in how slowly it bounces back. Physicists call this critical slowing down. It's the same kind of signal the Ditlevsens looked for in real ocean data. One catch. A 2025 study from the University of Wisconsin showed that a system can slow down for other reasons too. So even the warning sign comes with a warning.
+
+Here's what I take from all of it. The current can look fine right up until it isn't. And once it flips, easing off isn't enough to flip it back.
+
+The model, the five thousand runs, and every number in this video are on GitHub. Check my work.
+
+Tell me where you're watching from, and how winters have changed where you live.
+
+Next time, I give every car in a real city the same hurricane warning at the same moment, and watch who gets out.
+
+I run the numbers, so you don't have to.

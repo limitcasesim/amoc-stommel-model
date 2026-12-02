@@ -1,0 +1,10 @@
+Episode 1: I Built the Ocean Current That Keeps Europe Warm. Then I Broke It.
+
+Model, code, animation and edit: made for this channel (Python, skia-python, ffmpeg).
+Model: Stommel (1961) two-box model, nondimensional form after Dijkstra (2005), 5,000-run ensemble (seed 1961).
+Voice: custom voice made with ElevenLabs Voice Design ("Break It Narrator"), model eleven_v4_turbo.
+Typeface: Inter by Rasmus Andersson (SIL Open Font License 1.1).
+Map data: Natural Earth 1:50m land, countries and lakes (public domain).
+Music: composed in code for this video (tools/music.py, numpy synthesis), mixed under the voice with ducking (tools/mix.py).
+
+Research sources are listed in the video description.
